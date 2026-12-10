@@ -6,7 +6,8 @@ leaves for the person who forgot to water it.
 
 The line is fixed and deterministic. stdlib only, no network, no reads
 outside this repository. The output folder is created if missing; only
-entry.txt inside it is written, never the folder itself.
+entry.txt inside it is written, never the folder itself. One line, one
+voice: the plant states the arrangement plainly and stops there.
 
 Verified under grader-identical limits (no network, read-only repo copy,
 cwd=/, empty env, 10 s): exit 0 twice, byte-identical output, sha256
